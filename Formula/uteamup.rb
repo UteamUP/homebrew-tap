@@ -5,13 +5,13 @@
 class Uteamup < Formula
   desc "UteamUP CLI - Command-line interface for the UteamUP platform"
   homepage "https://uteamup.com"
-  version "6.18.0"
+  version "6.18.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/uteamup/cli/releases/download/6.18.0/uteamup_6.18.0_darwin_amd64.tar.gz"
-      sha256 "ea3a17e9c5101e14721d45a9f3be8768f1f57951b505c6359bcb8a910488c1fe"
+      url "https://github.com/uteamup/cli/releases/download/6.18.1/uteamup_6.18.1_darwin_amd64.tar.gz"
+      sha256 "26213bed746552206116a5d8b60741c59f03cc25e8ec38160261d3fde195b7ec"
 
       define_method(:install) do
         bin.install "uteamup"
@@ -19,8 +19,8 @@ class Uteamup < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/uteamup/cli/releases/download/6.18.0/uteamup_6.18.0_darwin_arm64.tar.gz"
-      sha256 "301c9f7423b9e06cea7be83494418e16575dee078a97cb7ea6edce4bc9af70cf"
+      url "https://github.com/uteamup/cli/releases/download/6.18.1/uteamup_6.18.1_darwin_arm64.tar.gz"
+      sha256 "cef9cfc9ce2fca4da5bf835abc5ffd49cffb0877a6406473a1575456d4498613"
 
       define_method(:install) do
         bin.install "uteamup"
@@ -31,16 +31,16 @@ class Uteamup < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/uteamup/cli/releases/download/6.18.0/uteamup_6.18.0_linux_amd64.tar.gz"
-      sha256 "415e0fe8111fb99a4a67611604be6ee27b690e67112d56c9a5f310b33c0f1bd6"
+      url "https://github.com/uteamup/cli/releases/download/6.18.1/uteamup_6.18.1_linux_amd64.tar.gz"
+      sha256 "929c31a01cb41e04ea8fd30d32013445948d173ee260846f9f8ba0c1c405a2b5"
       define_method(:install) do
         bin.install "uteamup"
         ln_sf bin/"uteamup", bin/"ut"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/uteamup/cli/releases/download/6.18.0/uteamup_6.18.0_linux_arm64.tar.gz"
-      sha256 "286255d152a865b77192a46da72bf295e9bd45c678acaff8372c1abaa268b313"
+      url "https://github.com/uteamup/cli/releases/download/6.18.1/uteamup_6.18.1_linux_arm64.tar.gz"
+      sha256 "3eabfd001452d317b7129980ad27c45d0ecaf1a06d619cacd3a4c5f2ecbc02c0"
       define_method(:install) do
         bin.install "uteamup"
         ln_sf bin/"uteamup", bin/"ut"
